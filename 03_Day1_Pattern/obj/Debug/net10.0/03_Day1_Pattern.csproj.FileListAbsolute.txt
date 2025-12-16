@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\bin\Debug\net10.0\03_Day1_Pattern.exe
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\bin\Debug\net10.0\03_Day1_Pattern.deps.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\bin\Debug\net10.0\03_Day1_Pattern.runtimeconfig.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\bin\Debug\net10.0\03_Day1_Pattern.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\bin\Debug\net10.0\03_Day1_Pattern.pdb
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\03_Day1_Pattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\03_Day1_Pattern.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\03_Day1_Pattern.AssemblyInfo.cs
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\03_Day1_Pattern.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\03_Day1_Pattern.sourcelink.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\03_Day1_Pattern.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\refint\03_Day1_Pattern.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\03_Day1_Pattern.pdb
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\03_Day1_Pattern.genruntimeconfig.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\03_Day1_Pattern\obj\Debug\net10.0\ref\03_Day1_Pattern.dll

@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\bin\Debug\net10.0\01_core_Hello.exe
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\bin\Debug\net10.0\01_core_Hello.deps.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\bin\Debug\net10.0\01_core_Hello.runtimeconfig.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\bin\Debug\net10.0\01_core_Hello.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\bin\Debug\net10.0\01_core_Hello.pdb
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\01_core_Hello.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\01_core_Hello.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\01_core_Hello.AssemblyInfo.cs
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\01_core_Hello.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\01_core_Hello.sourcelink.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\01_core_Hello.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\refint\01_core_Hello.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\01_core_Hello.pdb
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\01_core_Hello.genruntimeconfig.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_core_Hello\obj\Debug\net10.0\ref\01_core_Hello.dll

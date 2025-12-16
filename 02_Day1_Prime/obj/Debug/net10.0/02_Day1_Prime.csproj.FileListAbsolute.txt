@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\bin\Debug\net10.0\02_Day1_Prime.exe
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\bin\Debug\net10.0\02_Day1_Prime.deps.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\bin\Debug\net10.0\02_Day1_Prime.runtimeconfig.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\bin\Debug\net10.0\02_Day1_Prime.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\bin\Debug\net10.0\02_Day1_Prime.pdb
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\02_Day1_Prime.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\02_Day1_Prime.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\02_Day1_Prime.AssemblyInfo.cs
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\02_Day1_Prime.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\02_Day1_Prime.sourcelink.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\02_Day1_Prime.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\refint\02_Day1_Prime.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\02_Day1_Prime.pdb
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\02_Day1_Prime.genruntimeconfig.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\02_Day1_Prime\obj\Debug\net10.0\ref\02_Day1_Prime.dll

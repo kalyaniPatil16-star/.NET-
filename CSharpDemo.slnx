@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="01_core_Hello/01_core_Hello.csproj" />
+  <Project Path="01_Standard_.Net/01_Standard_.Net.csproj" />
+  <Project Path="02_Day1_Prime/02_Day1_Prime.csproj" />
+  <Project Path="03_Day1_Pattern/03_Day1_Pattern.csproj" />
+</Solution>

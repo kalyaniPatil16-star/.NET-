@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Standard_.Net\bin\Debug\01_Standard_.Net.exe.config
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Standard_.Net\bin\Debug\01_Standard_.Net.exe
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Standard_.Net\bin\Debug\01_Standard_.Net.pdb
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Standard_.Net\obj\Debug\01_Standard_.Net.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Standard_.Net\obj\Debug\01_Standard_.Net.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Standard_.Net\obj\Debug\01_Standard_.Net.exe
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Standard_.Net\obj\Debug\01_Standard_.Net.pdb
