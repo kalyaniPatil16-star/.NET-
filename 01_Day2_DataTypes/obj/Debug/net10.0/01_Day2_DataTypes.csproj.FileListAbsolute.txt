@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\bin\Debug\net10.0\01_Day2_DataTypes.exe
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\bin\Debug\net10.0\01_Day2_DataTypes.deps.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\bin\Debug\net10.0\01_Day2_DataTypes.runtimeconfig.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\bin\Debug\net10.0\01_Day2_DataTypes.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\bin\Debug\net10.0\01_Day2_DataTypes.pdb
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\01_Day2_DataTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\01_Day2_DataTypes.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\01_Day2_DataTypes.AssemblyInfo.cs
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\01_Day2_DataTypes.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\01_Day2_DataTypes.sourcelink.json
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\01_Day2_DataTypes.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\refint\01_Day2_DataTypes.dll
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\01_Day2_DataTypes.pdb
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\01_Day2_DataTypes.genruntimeconfig.cache
+C:\Users\Admin\Desktop\.Net\CSharpDemo\01_Day2_DataTypes\obj\Debug\net10.0\ref\01_Day2_DataTypes.dll
